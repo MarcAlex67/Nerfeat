@@ -150,7 +150,7 @@ Desarrollar una aplicación móvil/web funcional que ayude a gente que le cuesta
 *Guía de estilo, paleta de colores, tipografías y componentes de interfaz.*
 
 ### 6.2. Mockups
-*Prototipos visuales de la aplicación (pantalla de progreso muscular, escáner e interfaz del Chef IA).*
+Aquí en nuestro mockup os dejamos el enlace para que podais verlo.
 
 ### 6.3. Mapa de Navegabilidad
 *Diagrama de flujo de usuario y experiencia de navegación entre páginas.*
