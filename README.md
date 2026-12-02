@@ -98,7 +98,7 @@ Desarrollar una aplicación móvil/web funcional que ayude a gente que le cuesta
 ### Materiales Lógicos (Software y Herramientas)
 - **IDE & Entorno:** Visual Studio Code / Android Studio
 - **Frontend / Backend:** React Native / Node.js o Python (FastAPI)
-- **Base de Datos:** Firebase / PostgreSQL
+- **Base de Datos:** MySQL
 - **Librerías de IA & APIs:** OpenCV
 
 ---
