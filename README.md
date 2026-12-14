@@ -133,7 +133,8 @@ Desarrollar una aplicación móvil/web funcional que ayude a gente que le cuesta
 <br>
 
 ### 5.1. Diagrama de Red
-*Esquema global de la red donde se despliega la plataforma.*
+<img width="891" height="562" alt="image" src="https://github.com/user-attachments/assets/45709df4-5eaa-4f35-bb6a-e1732c390d1e" />
+
 
 ### 5.2. Mapa Físico
 *Ubicación, conexiones y hardware de los equipos de la infraestructura.*
